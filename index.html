@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //Задание 1
+function funct()
+{
+    i = 1;
+
+    for ( i = 1; i <= 30; i++) {
+        if (i % 3 === 0) 
+        {
+          console.log(i);
+        }
+    }
+}
+funct();
+//Задание 2
+
+function getName(people) {
+    let oldestName = null;
+    let maxAge = -Infinity;
+    
+    for (let name in people) {
+        if (people.hasOwnProperty(name) && people[name] > maxAge) {
+            maxAge = people[name];
+            oldestName = name;
+        }
+    }
+    
+    return oldestName;
+}
+
+const ages = {
+    "Анна": 25,
+    "Иван": 35,
+    "Мария": 42,
+    "Петр": 30
+};
+
+console.log(getName(ages)); 
+    </script>
+</body>
+</html>
